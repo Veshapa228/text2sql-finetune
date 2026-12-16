@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model outputs: these go to Google Drive / Hugging Face Hub, never git
+outputs/
+checkpoints/
+lora_*/
+*.safetensors
+*.bin
+*.gguf
+
+# Secrets
+.env

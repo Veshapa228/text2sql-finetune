@@ -1,0 +1,6 @@
+# Local tools only (tests + data exploration). Training runs on Colab,
+# where the notebook installs its own GPU packages (unsloth, torch, trl).
+datasets>=3.0
+pandas>=2.2
+pytest>=8.0
+jupyter>=1.1
